@@ -2,23 +2,23 @@
      edit /home/ubuntu/kdg-profile/build.js and run `node build.js`. -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="cards/hero-dark.svg?v=ebb6a1a7e4352a7c">
-  <img alt="Kylian de Groot" src="cards/hero-light.svg?v=ebb6a1a7e4352a7c" width="880">
+  <source media="(prefers-color-scheme: dark)" srcset="cards/hero-dark.svg?v=b844d92f74088ffd">
+  <img alt="Kylian de Groot" src="cards/hero-light.svg?v=b844d92f74088ffd" width="880">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="cards/work-dark.svg?v=ebb6a1a7e4352a7c">
-  <img alt="What I do: building products, software and apis, automation, synthetic data" src="cards/work-light.svg?v=ebb6a1a7e4352a7c" width="880">
+  <source media="(prefers-color-scheme: dark)" srcset="cards/work-dark.svg?v=b844d92f74088ffd">
+  <img alt="What I do: building products, software and apis, automation, synthetic data" src="cards/work-light.svg?v=b844d92f74088ffd" width="880">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="cards/heat-dark.svg?v=ebb6a1a7e4352a7c">
-  <img alt="GitHub contributions" src="cards/heat-light.svg?v=ebb6a1a7e4352a7c" width="880">
+  <source media="(prefers-color-scheme: dark)" srcset="cards/heat-dark.svg?v=b844d92f74088ffd">
+  <img alt="GitHub contributions" src="cards/heat-light.svg?v=b844d92f74088ffd" width="880">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="cards/langs-dark.svg?v=ebb6a1a7e4352a7c">
-  <img alt="Languages" src="cards/langs-light.svg?v=ebb6a1a7e4352a7c" width="880">
+  <source media="(prefers-color-scheme: dark)" srcset="cards/langs-dark.svg?v=b844d92f74088ffd">
+  <img alt="Languages" src="cards/langs-light.svg?v=b844d92f74088ffd" width="880">
 </picture>
 
 ### elsewhere
